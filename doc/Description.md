@@ -35,3 +35,4 @@ This project aims to bridge the gap between microscopic biophysical retinal mode
 ### 5. Validation
 * Compare synthetic BOLD signals derived from the biophysical model against real fMRI data collected under identical stimulus conditions.
 * Quantify the improvement (if any) in pRF parameter estimates when using biophysically grounded inputs versus traditional stimulus-based modeling.
+
